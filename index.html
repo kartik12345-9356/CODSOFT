@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/9.4.4/math.min.js"></script>
+    <link rel="shortcut icon" href="/icons2/nav.png" type="image/x-icon">
+    <meta name="google-site-verification" content="K738L9OluvUXL7-PL1Z-zteAEi50SILXgfy-ofCfVw4" />
+</head>
+
+<body>
+    <main>
+        <div class="input">
+            <input id="display" readonly type="text">
+        </div>
+        <div id="display2"></div>
+
+        <div class="buttons">
+            <button onclick="apppend('+')" class="operition">
+                <img src="icons2\1.png" height="20px" width="20px" alt="">
+            </button>
+            <button onclick="apppend('7')" class=" number">7</button>
+            <button onclick="apppend('8')" class=" number">8</button>
+            <button onclick="apppend('9')" class=" number">9</button>
+            <button onclick="apppend('*')" class=" operition">
+                <img src="icons2\3.png" height="18px" width="18px" alt="">
+            </button>
+            <button onclick="apppend('4')" class=" number">4</button>
+            <button onclick="apppend('5')" class=" number">5</button>
+            <button onclick="apppend('6')" class=" number">6</button>
+            <button onclick="apppend('/')" class=" operition">
+                <img src="icons2\4.png" height="25px" width="25px" alt="">
+            </button>
+            <button onclick="apppend('1')" class=" number">1</button>
+            <button onclick="apppend('2')" class=" number">2</button>
+            <button onclick="apppend('3')" class=" number">3</button>
+            <button onclick="apppend('-')" class=" operition">
+                <img src="icons2\2.png" height="25px" width="22px" alt="">
+            </button>
+            <button onclick="apppend('.')" class=" number">.</button>
+            <button onclick="apppend('0')" class=" number">0</button>
+            <button onclick="calc()" class="operition">
+                <img src="icons2\6.png" height="20px" width="20px" alt="">
+            </button>
+            <button onclick="clearDisplay()" class=" operition"><strong>C</strong></button>
+            <button onclick="back()" class=" operition">
+                <img src="icons2\5.png" height="25px" width="25px" alt="">
+            </button>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
